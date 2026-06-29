@@ -1,0 +1,397 @@
+#EXTM3U
+#EXTINF:0,tvg-logo="https://avatars.githubusercontent.com/u/147122709?s=400&u=984f7aa9b7632c5d74ac472b9148e2b783eb2141&v=4", G-ZUZ
+https://stream.zeno.fm/1oubyxkatphtv
+#EXTINF:0,tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Las_Estrellas_logo_%282016%29.png", LAS ESTRELLAS
+https://dai.google.com/ssai/event/_e1s_U52SCGL6zTnlTrbVQ/master.m3u8
+#EXTINF:0, tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Las_Estrellas_logo_%282016%29.png", LAS ESTRELLAS
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:0,tvg-logo="https://logo.lusha.co/d/company_37227128_logo.jpg", ESTRELLA TV
+https://estrellatv-oando.amagi.tv/playlist.m3u8
+#EXTINF:0,tvg-logo="https://media.licdn.com/dms/image/C4E0BAQGipDgKKgdWJw/company-logo_200_200/0/1570809309732?e=2147483647&v=beta&t=vaWpGxuSdGmX-m6qPY7CImyoSp343xzFOmoMvQBnmbc", CANAL 6
+https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
+#EXTINF:0,tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEiGsfNhQRRv4bPBxaFVYy6eyBLqMGggR_qnGsH_sbqWQ7wkOFD2Oyj6lT3dR4RXwDaB5bUxkKrZWZ64-GWdcZyDc65en1V1S6kJEAmdpoks_pJ7sTgD6n9CmPuWxmT0uOhBgPbuDFRwx193orlIXw3FSd3HsZkWCDYqJUKwXjd73GTl9qtiuFRx1NI8aO6R", TELE RITMO
+https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
+#EXTINF:0,tvg-logo="https://cdn.mitvstatic.com/channels/mx_az-corazon_m.png", AZ CORAZON
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4826
+#EXTINF:0,tvg-logo="https://mediaplan.com.gt/wp-content/uploads/2021/05/logotipo-azteca.png", AZ INTERNACIONAL
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4828
+#EXTINF:0,tvg-logo=https://i.imgur.com/Og17U9N.png", ADN40
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+#EXTINF:0,tvg-logo=https://i.imgur.com/TWk9gfd.png", a+
+https://mdstrm.com/live-stream-playlist/60b56be1000ea50835fa1e63.m3u8
+#EXTINF:0, Teleformula
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
+#EXTINF:0, Milenio
+https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
+#EXTINF:0, Telemundo
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+
+#EXTINF:-0,"tvg-logo="https://static.tvmaze.com/uploads/images/large_landscape/406/1015704.jpg", Canal 5
+https://streamvidex.qzz.io/videx/canal5mx/index.m3u8
+
+#EXTINF:-1 tvg-id="DSports" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/DSports_logo.svg" group-title="Deportes",DSports (Opción 1)
+http://190.108.83.69:8000/play/a05w/index.m3u8
+
+#EXTINF:-1 tvg-id="DSports" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/DSports_logo.svg" group-title="Deportes",DSports (Opción 3)
+http://148.222.230.197:8000/play/a0mm/index.m3u8
+
+#EXTINF:-1 tvg-id="DSports" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/DSports_logo.svg" group-title="Deportes",DSports (Opción 4)
+http://181.64.27.65:8000/play/a0dq/index.m3u8
+
+#EXTINF:-1 tvg-id="DSports" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/DSports_logo.svg" group-title="Deportes",DSports (Opción 5)
+http://38.187.7.252:8000/play/a03d/index.m3u8
+
+#EXTINF:-1 tvg-id="DSports" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/DSports_logo.svg" group-title="Deportes",DSports (Opción 6)
+http://190.223.48.46:8000/play/a028/index.m3u8
+
+#EXTINF:-1 tvg-id="DSports" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/DSports_logo.svg" group-title="Deportes",DSports (Opción 7)
+http://191.97.59.33:8000/play/a09t/index.m3u8
+
+#EXTINF:-1 tvg-id="DSports" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/DSports_logo.svg" group-title="Deportes",DSports (Opción 10)
+http://8.243.126.131:8000/play/a05a/index.m3u8
+
+#EXTINF:-1 group-title="-", Folklore TV
+http://38.252.215.33:8000/play/a008/index.m3u8
+#EXTINF:-1 group-title="-",+CINE
+http://38.252.215.33:8000/play/a00g/index.m3u8
+#EXTINF:-1 group-title="-",+CINE CLASSIC
+http://38.252.215.33:8000/play/a00s/index.m3u8
+#EXTINF:-1 group-title="-",+CINE FAMILY
+http://38.252.215.33:8000/play/a00n/index.m3u8
+#EXTINF:-1 group-title="-",AMERICA
+http://38.252.215.33:8000/play/a08j/index.m3u8
+#EXTINF:-1 group-title="-",ANIMAL PLANET
+http://38.252.215.33:8000/play/a018/index.m3u8
+#EXTINF:-1 group-title="-",ATV
+http://38.252.215.33:8000/play/a08q/index.m3u8
+#EXTINF:-1 group-title="-",ATV+
+http://38.252.215.33:8000/play/a08n/index.m3u8
+#EXTINF:-1 group-title="-",ATV-SUR
+http://38.252.215.33:8000/play/a08m/index.m3u8
+#EXTINF:-1 group-title="-",BETHEL
+http://38.252.215.33:8000/play/a00f/index.m3u8
+#EXTINF:-1 group-title="-",CANAL ADULTO
+http://38.252.215.33:8000/play/a019/index.m3u8
+#EXTINF:-1 group-title="-",CANAL ADULTO 2
+http://38.252.215.33:8000/play/a01a/index.m3u8
+#EXTINF:-1 group-title="-",CANAL CLARO
+http://38.252.215.33:8000/play/a00u/index.m3u8
+#EXTINF:-1 group-title="-",CANAL N
+http://38.252.215.33:8000/play/a00j/index.m3u8
+#EXTINF:-1 group-title="-",CARTOONITO
+http://38.252.215.33:8000/play/a009/index.m3u8
+#EXTINF:-1 group-title="-",CINE LATINO
+http://38.252.215.33:8000/play/a017/index.m3u8
+#EXTINF:-1 group-title="-",CINE MEXICANO
+http://38.252.215.33:8000/play/a015/index.m3u8
+#EXTINF:-1 group-title="-",CINEMA GLOBAL
+http://38.252.215.33:8000/play/a01d/index.m3u8
+#EXTINF:-1 group-title="-",CINEMAX HD
+http://38.252.215.33:8000/play/a012/index.m3u8
+#EXTINF:-1 group-title="-",CONECTA2TV
+http://38.252.215.33:8000/play/a00h/index.m3u8
+#EXTINF:-1 group-title="-",DISNEY
+http://38.252.215.33:8000/play/a013/index.m3u8
+#EXTINF:-1 group-title="-",DPELICULAS
+http://38.252.215.33:8000/play/a016/index.m3u8
+#EXTINF:-1 group-title="-",DREAMWORKS HD
+http://38.252.215.33:8000/play/a006/index.m3u8
+#EXTINF:-1 group-title="-",DSPORT
+http://38.252.215.33:8000/play/a082/index.m3u8
+#EXTINF:-1 group-title="-",E-SPORTS MAX
+http://38.252.215.33:8000/play/a00r/index.m3u8
+#EXTINF:-1 group-title="-",ENCUENTRO ANDINO
+http://38.252.215.33:8000/play/a01l/index.m3u8
+#EXTINF:-1 group-title="-",ESPN PERUANO
+http://38.252.215.33:8000/play/a011/index.m3u8
+#EXTINF:-1 group-title="-",ESPN PREMIUN
+http://38.252.215.33:8000/play/a01e/index.m3u8
+#EXTINF:-1 group-title="-",EXITOSA
+http://38.252.215.33:8000/play/a001/index.m3u8
+#EXTINF:-1 group-title="-",FMH FAMILIA
+http://38.252.215.33:8000/play/a00p/index.m3u8
+#EXTINF:-1 group-title="-",FMH KIPS
+http://38.252.215.33:8000/play/a01q/index.m3u8
+#EXTINF:-1 group-title="-",FMH MOVIES
+http://38.252.215.33:8000/play/a01k/index.m3u8
+#EXTINF:-1 group-title="-",FREE TV DRAMA
+http://38.252.215.33:8000/play/a00o/index.m3u8
+#EXTINF:-1 group-title="-",FREE TV HORROR
+http://38.252.215.33:8000/play/a00i/index.m3u8
+#EXTINF:-1 group-title="-",HBO
+http://38.252.215.33:8000/play/a00d/index.m3u8
+#EXTINF:-1 group-title="-",HBO FAMILY
+http://38.252.215.33:8000/play/a004/index.m3u8
+#EXTINF:-1 group-title="-",HBO XTREME
+http://38.252.215.33:8000/play/a00b/index.m3u8
+#EXTINF:-1 group-title="-",HISTORY
+http://38.252.215.33:8000/play/a01f/index.m3u8
+#EXTINF:-1 group-title="-",KARABANA URBANO
+http://38.252.215.33:8000/play/a01n/index.m3u8
+#EXTINF:-1 group-title="-",KARIBEÑA
+http://38.252.215.33:8000/play/a08h/index.m3u8
+#EXTINF:-1 group-title="-",LA TELE
+http://38.252.215.33:8000/play/a003/index.m3u8
+#EXTINF:-1 group-title="-",LATINA
+http://38.252.215.33:8000/play/a08i/index.m3u8
+#EXTINF:-1 group-title="-",LIGA MAX
+http://38.252.215.33:8000/play/a04q/index.m3u8
+#EXTINF:-1 group-title="-",LINIUM-ANIME
+http://38.252.215.33:8000/play/a01m/index.m3u8
+#EXTINF:-1 group-title="-",LOVE NATURE
+http://38.252.215.33:8000/play/a010/index.m3u8
+#EXTINF:-1 group-title="-",MAX ANIME
+http://38.252.215.33:8000/play/a08l/index.m3u8
+#EXTINF:-1 group-title="-",MILENIAL TV
+http://38.252.215.33:8000/play/a050/index.m3u8
+#EXTINF:-1 group-title="-",MOVISTAR DE PORTE
+http://38.252.215.33:8000/play/a088/index.m3u8
+#EXTINF:-1 group-title="-",NAT GEO
+http://38.252.215.33:8000/play/a01g/index.m3u8
+#EXTINF:-1 group-title="-",NORT UNION TV
+http://38.252.215.33:8000/play/a00e/index.m3u8
+#EXTINF:-1 group-title="-",PAMERICANA
+http://38.252.215.33:8000/play/a08k/index.m3u8
+#EXTINF:-1 group-title="-",PASIONES
+http://38.252.215.33:8000/play/a00w/index.m3u8
+#EXTINF:-1 group-title="-",PEQUE TV
+http://38.252.215.33:8000/play/a01s/index.m3u8
+#EXTINF:-1 group-title="-",PERUANISIMA
+http://38.252.215.33:8000/play/a08a/index.m3u8
+#EXTINF:-1 group-title="-",PLIN PLIN
+http://38.252.215.33:8000/play/a01j/index.m3u8
+#EXTINF:-1 group-title="-",RBG canal chota musica
+http://38.252.215.33:8000/play/a01o/index.m3u8
+#EXTINF:-1 group-title="-",RCN NOVELAS
+http://38.252.215.33:8000/play/a01c/index.m3u8
+#EXTINF:-1 group-title="-",RED GLOBAL HD
+http://38.252.215.33:8000/play/a08o/index.m3u8
+#EXTINF:-1 group-title="-",RIBEREÑA
+http://38.252.215.33:8000/play/a04z/index.m3u8
+#EXTINF:-1 group-title="-",RPP
+http://38.252.215.33:8000/play/a00a/index.m3u8
+#EXTINF:-1 group-title="-",RUMBA TV
+http://38.252.215.33:8000/play/a00l/index.m3u8
+#EXTINF:-1 group-title="-",SELVA TV
+http://38.252.215.33:8000/play/a01t/index.m3u8
+#EXTINF:-1 group-title="-",SONY MOVIES
+http://38.252.215.33:8000/play/a01h/index.m3u8
+#EXTINF:-1 group-title="-",STAR CHANEL
+http://38.252.215.33:8000/play/a00t/index.m3u8
+#EXTINF:-1 group-title="-",Space
+http://38.252.215.33:8000/play/a00z/index.m3u8
+#EXTINF:-1 group-title="-",Sun Channel HD
+http://38.252.215.33:8000/play/a028/index.m3u8
+#EXTINF:-1 group-title="-",TELE LIMA
+http://38.252.215.33:8000/play/a007/index.m3u8
+#EXTINF:-1 group-title="-",TELENOVELAS
+http://38.252.215.33:8000/play/a00v/index.m3u8
+#EXTINF:-1 group-title="-",TNT
+http://38.252.215.33:8000/play/a00y/index.m3u8
+#EXTINF:-1 group-title="-",TOONCAST
+http://38.252.215.33:8000/play/a01i/index.m3u8
+#EXTINF:-1 group-title="-",TV PERU
+http://38.252.215.33:8000/play/a00k/index.m3u8
+#EXTINF:-1 group-title="-",WARNER
+http://38.252.215.33:8000/play/a014/index.m3u8
+#EXTINF:-1 group-title="-",WESTV
+http://38.252.215.33:8000/play/a01r/index.m3u8
+#EXTINF:-1 group-title="-",WESTV LATIN
+http://38.252.215.33:8000/play/a00x/index.m3u8
+#EXTINF:-1 group-title="-",WILAX
+http://38.252.215.33:8000/play/a002/index.m3u8
+#EXTINF:-1 group-title="-",cinema claro
+http://38.252.215.33:8000/play/a080/index.m3u8
+#EXTINF:-1 group-title="-",onda DIGITAL
+http://38.252.215.33:8000/play/a057/index.m3u8
+#EXTINF:-1 group-title="-",telemundo
+http://38.252.215.33:8000/play/a087/index.m3u8
+
+#EXTINF:-1 tvg-id="AZTECAUNO" tvg-name="AZTECA UNO" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno-mediano.png" group-title="TV ABIERTA", AZTECA UNO 1.1 
+https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8?
+
+#EXTINF:-1 tvg-id="AZTECAUNO" tvg-name="AZTECA UNO" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno-mediano.png" group-title="TV ABIERTA", AZTECA UNO 1.1 -1h
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4833
+
+#EXTINF:-1 tvg-id="LASESTRELLAS" tvg-name="LAS ESTRELLAS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c0/Las_Estrellas_2017_Navidad.svg/revision/latest/scale-to-width-down/250?cb=20230202024114&path-prefix=es" group-title="TV ABIERTA", LAS ESTRELLAS 2.1 
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_6.m3u8
+
+#EXTINF:-1 tvg-id="FOROTV" tvg-name="FORO TV II" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/foro_tv-mediano.png" group-title="TV ABIERTA", FORO 4.1
+https://notusaauth.univision.com/api/v3/akamai-auth/token-auth?url=https://channel02secure-notusa.akamaized.net/hls/live/2023914/event01/index_6.m3u8&redirect=true
+
+#EXTINF:-1 tvg-id="FOROTV" tvg-name="FORO TV II" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/foro_tv-mediano.png" group-title="TV ABIERTA", N+ 4.2
+https://notusaauth.univision.com/api/v3/akamai-auth/token-auth?url=https://channel07secure-notusa.akamaized.net/hls/live/2036971/event01/index.m3u8&redirect=true
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ivantapia882804/rasta12/main/Emblems/xhctmx.png" group-title="TV ABIERTA", IMAGEN TV+
+https://igd-it-runtime.otteravision.com/igd/it/it_720.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ivantapia882804/rasta12/main/Emblems/xhctmx.png" group-title="TV ABIERTA", IMAGEN TV+
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6149
+
+#EXTINF:-1 group-title="TV ABIERTA", RADIO Y TELEVISIÓN DE HIDALGO 
+https://live20.bozztv.com/akamaissh101/ssh101/rythtest/chunks.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", CLARO SPORTS
+https://dai.google.com/linear/hls/event/yINISWAPQ0CPhPixe-40wQ/master.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", CGTN ESPAÑOL 
+https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", TELEDIARIO NOW
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=11014&avod=1&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1ynn&did=3dafe10496907bcf3d5a3415a3135845&ifa_type=sessionid&app_bundle=com.canela.ott&app_store_url=https%3A%2F%2Fwww.canela.tv%2Fdevices&app_domain=canela.tv&app_name=canelatv&custom_targeting=web&custom_4=internal&player_height=720&player_width=1280&content_channel=canelatv&content_dist_name=internal&device_make=&device_model=&device_os=web&preferred_language=en&consent=1&gdpr=0&custom_12=0&custom_15=es&custom_16=en&custom_17=es&country=mx&country_region=mexico%20city&postal_code=07890&site_page=https%253a%252f%252fwww.canela.tv%252fes%252flinear%252ftelediario-now&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=handset&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=web&timestamp=1726015280&id=69276&ip=2806%3A2f0%3Aa2a0%3Afb1d%3A7121%3A79d4%3Ac454%3A16ac&override_expiration=1500&deliveryProfileId=23762&sign=1MztDmTEi0FHwHXT9qSFpZNa08kwr6CgtXl8ZbK0rIs%3D
+
+#EXTINF:-1 tvg-id="MULTIMEDIOSPLUS" tvg-name="MULTIMEDIOS PLUS II" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/multimedios_plus-mediano.png" group-title="TV ABIERTA", CDMX CANAL 6.1
+https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8?
+
+#EXTINF:-1 tvg-id="MILENIOTV" tvg-name="MILENIO TV" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/milenio_tv-mediano.png" group-title="TV ABIERTA", MILENIO 6.2
+https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8?uid=2i2bzPvKsEJ65OkOU6MbUwS0nQjEAxB7&sid=HN5SEWatl6lcA0kVSszqu3mpk35ney4P&pid=7RwOzwLBfqdEpmIE5PoQHI6Y6Sq2nmni&an=screen&at=web-app&av=v5.2.201&ref=https%3A%2F%2Fwww.multimedios.com%2F&res=300x150&without_cookies=false&dnt=true.m3u8
+
+#EXTINF:-1 tvg-id="ADN40" tvg-name="ADN 40" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/adn_40-mediano.png" group-title="TV ABIERTA", ADN 40 
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8?
+
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2018/07/Teleformula-en-vivo-Online-218x150.png" group-title="TV ABIERTA", TELEFORMULA 
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8?
+
+#EXTINF:-1 group-title="TV ABIERTA", EU CNNE 
+https://turnerlive.akamaized.net/hls/live/2006634/cnnespanol/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s303640/images/logog.png?t=151602" group-title="TV ABIERTA", FR FRANCE24 UHD
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", AL DW 
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", HISPAN TV 
+https://live.presstv.ir/hls/hispantv.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", RS RT 
+https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", TV BRICS
+https://espbrics.mediacdn.ru:443/cdn/brics/spanish/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", UNIVISION 24|7
+https://d2c043ja5c3fzo.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-kbmx2rye8x0uq/server/distrib/0d5L5aFqyXYNTJbA/zuvPJYoOOdEMDNF2j2mvmg.XD-5XW7bmDpD5yWfV328oU9NWPX1Y7dhiYqJY3ymkerRKjKvBm9YaKmRu09CS8ak3vKkgVwPUO3_k0fGhRTEqm9C52Akmi0bMrtkdFN-ApwGS5bzMeefjZWDmajrGpA-z7QefASsKjTkWAe3BlRJ_vz3lQhvxyaR-gTRDOtaBmPVj7kcBaZplJ2o86Rm6t4OZaOmdnH6WiW1GoB__4qhQJvpE8uBN8i_t4EJLrXsgpMTqttdcsGYmhH3W1nRYhFZ7tHSwWnrpfbk73-fLrtWcw/manifest.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", UNIVISION 24|7
+https://linear-254.frequency.stream:443/mt/studio/254/hls/master/playlist_1280x720.m3u8
+
+#EXTINF:-1 tvg-id="Azteca7.mx" tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="TV ABIERTA", AZTECA 7
+https://mdstrm.com/live-stream-playlist/609ad46a7a441137107d7a81.m3u8
+
+#EXTINF:-1 tvg-id="APRENDETV" tvg-name="AZTECA 7.2" tvg-logo="http://codiceenlinea.com/wp-content/uploads/2020/08/Aprende-en-Casa_2_LOGO2-792x445.png" group-title="TV ABIERTA", AZ+ 7.2 
+https://mdstrm.com/live-stream-playlist/60b56be1000ea50835fa1e63.m3u8
+
+#EXTINF:-1 tvg-logo="https://mvstv.com/wp-content/uploads/2020/08/cropped-mvstv_logo_wt-3.png" group-title="TV ABIERTA", MVS TV 6.4
+https://dish.akamaized.net/Content/HLS_HLS_CLR/Live/channel(mvs)/variant.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", POPCORN CENTRAL 6.4
+https://freetv.stream.olympusatmedia.com:443/index1080p/partial.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", TURISTIK TV
+https://cdn1.cef-technology.com/stream_web/turistik/chunks.m3u8?nimblesessionid=4178860
+
+#EXTINF:-1 group-title="TV ABIERTA", SONY CHANNEL
+https://fl3.moveonjoy.com/Sony_Movie_Channel/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/once_tv_mexico-mediano.png" group-title="TV ABIERTA", ONCE.3 Señal Digital 
+https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/playlist.m3u8?
+
+#EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/once_tv_mexico-mediano.png" group-title="TV ABIERTA", ONCE MÉXICO 
+https://vivo.canaloncelive.tv:443/alivepkgr3/ngrp:cepro_all/chunklist_b2098304.m3u8
+
+#EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/once_tv_mexico-mediano.png" group-title="TV ABIERTA", ONCE MÉXICO 1.11
+https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/chunklist_b2098304.m3u8
+
+#EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/once_tv_mexico-mediano.png" group-title="TV ABIERTA", ONCE 11.1
+https://s5.mexside.net:1936/stream/stream/chunklist_w533253457.m3u8
+
+#EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/once_tv_mexico-mediano.png" group-title="TV ABIERTA", ONCE 11.1
+https://s5.mexside.net:1936/stream/stream/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bb/XHSPR-TDT_%28Canal_14_MX%29.png/revision/latest?cb=20200410213940" group-title="TV ABIERTA", CANAL CATORCE 
+https://s5.mexside.net:1936/canal14/canal14/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bb/XHSPR-TDT_%28Canal_14_MX%29.png/revision/latest?cb=20200410213940" group-title="TV ABIERTA", TV MIGRANTE
+https://s5.mexside.net:1936/tvmigrante/tvmigrante/chunklist_w850318408.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", CANAL DEL CONGRESO JALISCO 
+https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://iconape.com/wp-content/png_logo_vector/justiciatv-logo.png" group-title="TV ABIERTA", JUSTICIA TV 
+https://live-scjn.ovp-vivaro.digital:443/ovp-origin/638a22b47746d/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2017/10/TV-Cuatro-Canal-4.1-Guanajuato-en-vivo-Online-218x150.png" group-title="TV ABIERTA", GTO TV4.1 
+https://5ca3e84a76d30.streamlock.net/tv4/smil:tv4.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2017/10/TV-Cuatro-Canal-4.1-Guanajuato-en-vivo-Online-218x150.png" group-title="TV ABIERTA", GTO TV4.1 UHD
+https://5f1af61612fb5.streamlock.net/tv4/smil:tv4.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2017/10/TV-Cuatro-Canal-4.2-Guanajuato-en-vivo-Online-218x150.png" group-title="TV ABIERTA", GTO TV4.2 
+https://5f2c1b0d880e5.streamlock.net/tv42/smil:tv42.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2017/10/TV-Cuatro-Canal-4.2-Guanajuato-en-vivo-Online-218x150.png" group-title="TV ABIERTA", GTO TV4.2 
+https://5f2c1b0d880e5.streamlock.net/tv42/smil:tv42.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2017/10/TV-Cuatro-Canal-4.3-Guanajuato-en-vivo-Online-218x150.png" group-title="TV ABIERTA", GTO TV4.3 UHD 
+https://5f1af61612fb5.streamlock.net/tv43gto/smil:tv43gto.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2017/10/TV-Cuatro-Canal-4.1-Guanajuato-en-vivo-Online-218x150.png" group-title="TV ABIERTA", GTO TV4.4 UHD 
+https://5ca3e84a76d30.streamlock.net/tv44gto/smil:tv44gto.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", EXPRESA TV CELAYA 
+https://5ca9af4645e15.streamlock.net:443/teleradio/smil:teleradio.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/i4N1CVp.png" group-title="TV ABIERTA", CHP Canal 10
+https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Tv_UNAM.png" group-title="TV ABIERTA", TV UNAM 20.1
+https://5e50264bd6766.streamlock.net/tvunam/videotvunam/chunklist_w1747392996_DVR.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ivantapia882804/rasta12/main/Emblems/capital.png" group-title="TV ABIERTA", CAPITAL21 
+https://video.cdmx.gob.mx/redes/stream.m3u8?
+
+#EXTINF:-1 tvg-logo="http://manualdeimagen.canal22.org.mx/img/original.png" group-title="TV ABIERTA", CANAL 22.1
+https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ivantapia882804/rasta12/main/Emblems/can222.png" group-title="TV ABIERTA", CANAL 22.2 
+https://5fc584f3f19c9.streamlock.net/canal222/smil:canal222.smil/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny81LzIwMjMgMTE6MDM6MTQgUE0maGFzaF92YWx1ZT12K01UNWdtZWkzSERVdFJGNUN2UXFnPT0mdmFsaWRtaW51dGVzPTUmaWQ9
+
+#EXTINF:-1 tvg-name="MEXIQUENSE" tvg-logo="https://s3.amazonaws.com/rytvmx/wpmedia/2020/07/14141848/logoNew.png" group-title="TV ABIERTA", MEXIQUENSE Tv 34.1
+https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8?
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Tv_UNAM.png" group-title="TV ABIERTA", ILCE
+https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", EXAtv
+https://mvs.daioncdn.net:443/exatv/exatv_1080p.m3u8?&sid=76arxwhpzqio&app=188fff62-593e-43fb-8604-34d30d693c1e&ce=2
+
+#EXTINF:-1 group-title="TV ABIERTA", MTVHist
+http://45.88.92.3/tr3_MTVHits_SD/index.m3u8?token=test
+
+#EXTINF:-1 group-title="TV ABIERTA", STINGRAY CLASSICA
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", EWTN
+https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/l4hjmzyf/720/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ivantapia882804/rasta12/main/Emblems/tlr.png" group-title="TV ABIERTA", TELERITMO 6.3
+https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", TELEHIT 
+https://streamer1.nexgen.bz/TELEHIT/index.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", UNIVERSO 
+http://belami.top/DATAS/arm/plays.php?ch=96&f=.m3u8
+
+#EXTINF:-1 group-title="TV ABIERTA", UNIVERSO 
+http://190.11.225.124:5000/live/universo_hd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/ITx8bTj.png" group-title="TV ABIERTA", TVE INTERNACIONAL AMERICA HD 
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_dvr_1080.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/ITx8bTj.png" group-title="TV ABIERTA", TVE INTERNACIONAL AMERICA HD 
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/a8w1QRn.png" group-title="TV ABIERTA", STAR TVE AMERICA HD 
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
